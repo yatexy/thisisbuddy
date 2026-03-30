@@ -1,0 +1,57 @@
+# 依赖目录
+node_modules/
+
+# 本地数据库
+thesis.db
+*.db
+*.db-journal
+
+# 上传文件目录（用户头像、文档）
+uploads/
+
+# 环境变量（可能包含 API Key 等敏感信息）
+.env
+.env.local
+.env.*.local
+
+# 日志文件
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 构建输出
+dist/
+build/
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+
+# 测试覆盖率报告
+coverage/
+
+# TypeScript 编译输出
+*.tsbuildinfo
+
+# 截图目录（如果不想上传）
+# screenshots/

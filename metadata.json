@@ -1,0 +1,5 @@
+{
+  "name": "ThesisBuddy - 论文智能学伴系统",
+  "description": "面向本科生的轻量级论文智能学伴系统，具备个性化问答与进度管理功能。",
+  "requestFramePermissions": []
+}
