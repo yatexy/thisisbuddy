@@ -59,31 +59,31 @@
 
 ## 项目截图
 
-> 以下截图需要自行补充：
+
 
 ### 登录页面
 `![登录页面](./screenshots/login.png)`
-> 建议截图内容：展示学号登录界面，体现简洁的 UI 设计
+> ![alt text](image.png)
 
 ### 主界面
 `![主界面](./screenshots/dashboard.png)`
-> 建议截图内容：展示论文工作台整体布局，包含侧边栏、编辑区、AI 聊天
+>![alt text](image-1.png)
 
 ### AI 聊天
 `![AI聊天](./screenshots/chat.png)`
-> 建议截图内容：展示与 AI 的对话，体现上下文自动注入效果
+![alt text](image-2.png)
 
 ### 进度管理
 `![进度管理](./screenshots/progress.png)`
-> 建议截图内容：展示四个阶段的进度统计，文档数和字数
+![alt text](image-3.png)
 
 ### 设置页面
 `![设置页面](./screenshots/settings.png)`
-> 建议截图内容：展示 AI 角色配置、API 设置、主题切换
+![alt text](image-4.png)
 
 ### 日历视图
 `![日历视图](./screenshots/calendar.png)`
-> 建议截图内容：展示日程管理和 AI 解析功能
+![alt text](image-5.png)
 
 ## 安装说明
 
